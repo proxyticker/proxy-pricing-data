@@ -14,48 +14,48 @@ effective price at 5, 50, 500 and 1,000 GB a month, with its breakdown, is on
 [proxyticker.com](https://proxyticker.com).
 
 <!-- prices:start -->
-<!-- generated_at: 2026-12-03T04:03:22Z -->
+<!-- generated_at: 2026-12-04T04:03:39Z -->
 
 | Provider | List price, $/GB at 50 GB/month | Checked |
 |---|---:|---|
-| [Bright Data](https://proxyticker.com/providers/brightdata) | $7.00 | 2026-12-03 |
-| [Byteful](https://proxyticker.com/providers/byteful) | $3.00 | 2026-12-03 |
-| [CatProxies](https://proxyticker.com/providers/catproxies) | $1.50 | 2026-12-03 |
-| [Databay](https://proxyticker.com/providers/databay) | $1.75 | 2026-12-03 |
-| [DataImpulse](https://proxyticker.com/providers/dataimpulse) | $1.00 | 2026-12-03 |
-| [Decodo](https://proxyticker.com/providers/decodo) | $3.00 | 2026-12-03 |
-| [Evomi](https://proxyticker.com/providers/evomi) | $0.49 | 2026-12-03 |
-| [FleetProxy](https://proxyticker.com/providers/fleetproxy) | $2.385 | 2026-12-03 |
-| [Floppydata](https://proxyticker.com/providers/floppydata) | $1.00 | 2026-12-03 |
-| [Froxy](https://proxyticker.com/providers/froxy) | $4.4286 | 2026-12-03 |
-| [Geonix](https://proxyticker.com/providers/geonix) | $2.10 | 2026-12-03 |
-| [Geonode](https://proxyticker.com/providers/geonode) | $0.693 | 2026-12-03 |
-| [HydraProxy](https://proxyticker.com/providers/hydraproxy) | $3.50 | 2026-12-03 |
-| [Infatica](https://proxyticker.com/providers/infatica) | $3.84 | 2026-12-03 |
-| [IPRoyal](https://proxyticker.com/providers/iproyal) | $5.25 | 2026-12-03 |
-| [MarsProxies](https://proxyticker.com/providers/marsproxies) | $3.1936 | 2026-12-03 |
+| [Bright Data](https://proxyticker.com/providers/brightdata) | $7.00 | 2026-12-04 |
+| [Byteful](https://proxyticker.com/providers/byteful) | $3.00 | 2026-12-04 |
+| [CatProxies](https://proxyticker.com/providers/catproxies) | $1.50 | 2026-12-04 |
+| [Databay](https://proxyticker.com/providers/databay) | $1.75 | 2026-12-04 |
+| [DataImpulse](https://proxyticker.com/providers/dataimpulse) | $1.00 | 2026-12-04 |
+| [Decodo](https://proxyticker.com/providers/decodo) | $3.00 | 2026-12-04 |
+| [Evomi](https://proxyticker.com/providers/evomi) | $0.49 | 2026-12-04 |
+| [FleetProxy](https://proxyticker.com/providers/fleetproxy) | $2.385 | 2026-12-04 |
+| [Floppydata](https://proxyticker.com/providers/floppydata) | $1.00 | 2026-12-04 |
+| [Froxy](https://proxyticker.com/providers/froxy) | $4.4286 | 2026-12-04 |
+| [Geonix](https://proxyticker.com/providers/geonix) | $2.10 | 2026-12-04 |
+| [Geonode](https://proxyticker.com/providers/geonode) | $0.693 | 2026-12-04 |
+| [HydraProxy](https://proxyticker.com/providers/hydraproxy) | $3.50 | 2026-12-04 |
+| [Infatica](https://proxyticker.com/providers/infatica) | $3.84 | 2026-12-04 |
+| [IPRoyal](https://proxyticker.com/providers/iproyal) | $5.25 | 2026-12-04 |
+| [MarsProxies](https://proxyticker.com/providers/marsproxies) | $3.1936 | 2026-12-04 |
 | [NodeMaven](https://proxyticker.com/providers/nodemaven) | $3.45 | 2026-12-02 |
 | [Oxylabs](https://proxyticker.com/providers/oxylabs) | $4.00 | 2026-12-01 |
-| [PacketStream](https://proxyticker.com/providers/packetstream) | $1.00 | 2026-12-03 |
-| [Proxidize](https://proxyticker.com/providers/proxidize) | $1.00 | 2026-12-03 |
-| [Proxmint](https://proxyticker.com/providers/proxmint) | $1.53 | 2026-12-03 |
-| [Proxy-Cheap](https://proxyticker.com/providers/proxy-cheap) | $1.20 | 2026-12-03 |
-| [Proxy-Seller](https://proxyticker.com/providers/proxy-seller) | $2.50 | 2026-12-03 |
-| [Proxy302](https://proxyticker.com/providers/proxy302) | $1.42 | 2026-12-03 |
-| [ProxyEmpire](https://proxyticker.com/providers/proxyempire) | $5.3571 | 2026-12-03 |
-| [ProxyScrape](https://proxyticker.com/providers/proxyscrape) | $2.65 | 2026-12-03 |
-| [ProxyShare](https://proxyticker.com/providers/proxyshare) | $0.90 | 2026-12-03 |
-| [PSB Proxy](https://proxyticker.com/providers/psb-proxy) | $1.35 | 2026-12-03 |
-| [QuanticData](https://proxyticker.com/providers/quanticdata) | $1.00 | 2026-12-03 |
-| [RapidProxy](https://proxyticker.com/providers/rapidproxy) | $1.04 | 2026-12-03 |
-| [Rayobyte](https://proxyticker.com/providers/rayobyte) | $2.00 | 2026-12-03 |
-| [Shifter](https://proxyticker.com/providers/shifter) | $1.00 | 2026-12-03 |
-| [SimplyNode](https://proxyticker.com/providers/simplynode) | $3.25 | 2026-12-03 |
-| [SOAX](https://proxyticker.com/providers/soax) | $3.00 | 2026-12-03 |
-| [Thordata](https://proxyticker.com/providers/thordata) | $1.50 | 2026-12-03 |
-| [Webshare](https://proxyticker.com/providers/webshare) | $2.45 | 2026-12-03 |
+| [PacketStream](https://proxyticker.com/providers/packetstream) | $1.00 | 2026-12-04 |
+| [Proxidize](https://proxyticker.com/providers/proxidize) | $1.00 | 2026-12-04 |
+| [Proxmint](https://proxyticker.com/providers/proxmint) | $1.53 | 2026-12-04 |
+| [Proxy-Cheap](https://proxyticker.com/providers/proxy-cheap) | $1.20 | 2026-12-04 |
+| [Proxy-Seller](https://proxyticker.com/providers/proxy-seller) | $2.50 | 2026-12-04 |
+| [Proxy302](https://proxyticker.com/providers/proxy302) | $1.42 | 2026-12-04 |
+| [ProxyEmpire](https://proxyticker.com/providers/proxyempire) | $5.3571 | 2026-12-04 |
+| [ProxyScrape](https://proxyticker.com/providers/proxyscrape) | $2.65 | 2026-12-04 |
+| [ProxyShare](https://proxyticker.com/providers/proxyshare) | $0.90 | 2026-12-04 |
+| [PSB Proxy](https://proxyticker.com/providers/psb-proxy) | $1.35 | 2026-12-04 |
+| [QuanticData](https://proxyticker.com/providers/quanticdata) | $1.00 | 2026-12-04 |
+| [RapidProxy](https://proxyticker.com/providers/rapidproxy) | $1.04 | 2026-12-04 |
+| [Rayobyte](https://proxyticker.com/providers/rayobyte) | $2.00 | 2026-12-04 |
+| [Shifter](https://proxyticker.com/providers/shifter) | $1.00 | 2026-12-04 |
+| [SimplyNode](https://proxyticker.com/providers/simplynode) | $3.25 | 2026-12-04 |
+| [SOAX](https://proxyticker.com/providers/soax) | $3.00 | 2026-12-04 |
+| [Thordata](https://proxyticker.com/providers/thordata) | $1.50 | 2026-12-04 |
+| [Webshare](https://proxyticker.com/providers/webshare) | $2.45 | 2026-12-04 |
 
-Last updated 2026-12-03 (prices last changed 2026-11-22) · [CC BY 4.0](LICENSE)
+Last updated 2026-12-04 (prices last changed 2026-11-22) · [CC BY 4.0](LICENSE)
 
 <!-- prices:end -->
 
@@ -78,25 +78,25 @@ the tier that applies at 50 GB a month, in USD — the `headline_price` field of
 per day are not covered.
 
 <!-- prices-mobile:start -->
-<!-- generated_at: 2026-12-03T04:03:22Z -->
+<!-- generated_at: 2026-12-04T04:03:39Z -->
 
 | Provider | List price, $/GB at 50 GB/month | Checked |
 |---|---:|---|
-| [CatProxies](https://proxyticker.com/mobile-proxies/catproxies) | $3.50 | 2026-12-03 |
-| [DataImpulse](https://proxyticker.com/mobile-proxies/dataimpulse) | $2.00 | 2026-12-03 |
-| [Evomi](https://proxyticker.com/mobile-proxies/evomi) | $3.40 | 2026-12-03 |
-| [FleetProxy](https://proxyticker.com/mobile-proxies/fleetproxy) | $3.06 | 2026-12-03 |
-| [Froxy](https://proxyticker.com/mobile-proxies/froxy) | $6.00 | 2026-12-03 |
-| [Infatica](https://proxyticker.com/mobile-proxies/infatica) | $6.00 | 2026-12-03 |
+| [CatProxies](https://proxyticker.com/mobile-proxies/catproxies) | $3.50 | 2026-12-04 |
+| [DataImpulse](https://proxyticker.com/mobile-proxies/dataimpulse) | $2.00 | 2026-12-04 |
+| [Evomi](https://proxyticker.com/mobile-proxies/evomi) | $3.40 | 2026-12-04 |
+| [FleetProxy](https://proxyticker.com/mobile-proxies/fleetproxy) | $3.06 | 2026-12-04 |
+| [Froxy](https://proxyticker.com/mobile-proxies/froxy) | $6.00 | 2026-12-04 |
+| [Infatica](https://proxyticker.com/mobile-proxies/infatica) | $6.00 | 2026-12-04 |
 | [Proxidize](https://proxyticker.com/mobile-proxies/proxidize) | $2.00 | 2026-12-03 |
-| [Proxy-Cheap](https://proxyticker.com/mobile-proxies/proxy-cheap) | $5.99 | 2026-12-03 |
-| [ProxyEmpire](https://proxyticker.com/mobile-proxies/proxyempire) | $6.6667 | 2026-12-03 |
-| [ProxyScrape](https://proxyticker.com/mobile-proxies/proxyscrape) | $2.65 | 2026-12-03 |
-| [PSB Proxy](https://proxyticker.com/mobile-proxies/psb-proxy) | $2.70 | 2026-12-03 |
-| [QuanticData](https://proxyticker.com/mobile-proxies/quanticdata) | $3.00 | 2026-12-03 |
-| [SimplyNode](https://proxyticker.com/mobile-proxies/simplynode) | $3.25 | 2026-12-03 |
+| [Proxy-Cheap](https://proxyticker.com/mobile-proxies/proxy-cheap) | $5.99 | 2026-12-04 |
+| [ProxyEmpire](https://proxyticker.com/mobile-proxies/proxyempire) | $6.6667 | 2026-12-04 |
+| [ProxyScrape](https://proxyticker.com/mobile-proxies/proxyscrape) | $2.65 | 2026-12-04 |
+| [PSB Proxy](https://proxyticker.com/mobile-proxies/psb-proxy) | $2.70 | 2026-12-04 |
+| [QuanticData](https://proxyticker.com/mobile-proxies/quanticdata) | $3.00 | 2026-12-04 |
+| [SimplyNode](https://proxyticker.com/mobile-proxies/simplynode) | $3.25 | 2026-12-04 |
 
-Last updated 2026-12-03 (prices last changed 2026-11-04) · [CC BY 4.0](LICENSE)
+Last updated 2026-12-04 (prices last changed 2026-11-04) · [CC BY 4.0](LICENSE)
 
 <!-- prices-mobile:end -->
 
