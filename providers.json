@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T04:03:33Z",
-  "data_changed_at": "2026-11-11T04:03:46Z",
+  "generated_at": "2026-12-12T04:03:22Z",
+  "data_changed_at": "2026-12-12T04:03:22Z",
   "license": "CC-BY-4.0",
   "attribution": "ProxyTicker, https://proxyticker.com",
   "providers": [
@@ -130,6 +130,16 @@
       "slug": "infatica",
       "name": "Infatica",
       "website_url": "https://infatica.io",
+      "status": "active",
+      "categories": [
+        "residential",
+        "mobile"
+      ]
+    },
+    {
+      "slug": "ipoasis",
+      "name": "IPOasis",
+      "website_url": "https://www.ipoasis.com",
       "status": "active",
       "categories": [
         "residential",
