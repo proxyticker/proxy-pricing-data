@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T04:04:00Z",
-  "data_changed_at": "2026-12-17T18:42:41Z",
+  "generated_at": "2026-12-20T04:03:54Z",
+  "data_changed_at": "2026-12-19T14:56:32Z",
   "license": "CC-BY-4.0",
   "attribution": "ProxyTicker, https://proxyticker.com",
   "providers": [
@@ -123,7 +123,8 @@
       "website_url": "https://hproxy.com",
       "status": "active",
       "categories": [
-        "residential"
+        "residential",
+        "mobile"
       ]
     },
     {
