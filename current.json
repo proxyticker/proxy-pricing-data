@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T04:04:38Z",
-  "data_changed_at": "2026-12-17T18:42:41Z",
+  "generated_at": "2026-12-22T04:04:03Z",
+  "data_changed_at": "2026-12-22T04:04:03Z",
   "license": "CC-BY-4.0",
   "attribution": "ProxyTicker, https://proxyticker.com",
   "providers": [
@@ -13,7 +13,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "7.00",
-      "checked_at": "2026-12-21T04:01:05Z",
+      "checked_at": "2026-12-22T04:00:26Z",
       "source_url": "https://brightdata.com/pricing/proxy-network/residential-proxies"
     },
     {
@@ -25,7 +25,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "3.00",
-      "checked_at": "2026-12-21T04:01:08Z",
+      "checked_at": "2026-12-22T04:00:30Z",
       "source_url": "https://byteful.com/pricing"
     },
     {
@@ -37,7 +37,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "1.50",
-      "checked_at": "2026-12-21T04:01:12Z",
+      "checked_at": "2026-12-22T04:00:34Z",
       "source_url": "https://catproxies.com/pricing"
     },
     {
@@ -61,7 +61,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "1.00",
-      "checked_at": "2026-12-21T04:01:20Z",
+      "checked_at": "2026-12-22T04:00:41Z",
       "source_url": "https://dataimpulse.com/residential-proxies/"
     },
     {
@@ -73,7 +73,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "3.00",
-      "checked_at": "2026-12-21T04:01:31Z",
+      "checked_at": "2026-12-22T04:00:52Z",
       "source_url": "https://decodo.com/proxies/residential-proxies/pricing"
     },
     {
@@ -85,7 +85,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "0.49",
-      "checked_at": "2026-12-21T04:01:35Z",
+      "checked_at": "2026-12-22T04:00:55Z",
       "source_url": "https://evomi.com/product/residential-proxies"
     },
     {
@@ -97,7 +97,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "2.385",
-      "checked_at": "2026-12-21T04:01:41Z",
+      "checked_at": "2026-12-22T04:01:02Z",
       "source_url": "https://fleetproxy.io/pricing"
     },
     {
@@ -109,7 +109,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "1.00",
-      "checked_at": "2026-12-21T04:01:45Z",
+      "checked_at": "2026-12-22T04:01:05Z",
       "source_url": "https://floppydata.com/proxy-type/residential-proxy/"
     },
     {
@@ -121,7 +121,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "4.4286",
-      "checked_at": "2026-12-21T04:01:49Z",
+      "checked_at": "2026-12-22T04:01:09Z",
       "source_url": "https://froxy.com/en/pricing"
     },
     {
@@ -133,7 +133,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "2.10",
-      "checked_at": "2026-12-21T04:01:54Z",
+      "checked_at": "2026-12-22T04:01:13Z",
       "source_url": "https://geonix.com/resident/"
     },
     {
@@ -145,7 +145,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "0.693",
-      "checked_at": "2026-12-21T04:01:57Z",
+      "checked_at": "2026-12-22T04:01:17Z",
       "source_url": "https://geonode.com/products/residential-proxies"
     },
     {
@@ -157,7 +157,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "1.25",
-      "checked_at": "2026-12-21T04:02:01Z",
+      "checked_at": "2026-12-22T04:01:20Z",
       "source_url": "https://hproxy.com/pricing/residential-proxies"
     },
     {
@@ -169,7 +169,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "3.50",
-      "checked_at": "2026-12-21T04:02:43Z",
+      "checked_at": "2026-12-22T04:02:02Z",
       "source_url": "https://hydraproxy.com/pricing/"
     },
     {
@@ -181,7 +181,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "3.84",
-      "checked_at": "2026-12-21T04:02:47Z",
+      "checked_at": "2026-12-22T04:02:06Z",
       "source_url": "https://infatica.io/pricing/"
     },
     {
@@ -193,7 +193,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "2.50",
-      "checked_at": "2026-12-21T04:02:50Z",
+      "checked_at": "2026-12-22T04:02:09Z",
       "source_url": "https://www.ipoasis.com/proxy/dynamic-residential"
     },
     {
@@ -205,7 +205,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "5.25",
-      "checked_at": "2026-12-21T04:03:03Z",
+      "checked_at": "2026-12-22T04:02:23Z",
       "source_url": "https://iproyal.com/pricing/residential-proxies/"
     },
     {
@@ -217,7 +217,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "3.493",
-      "checked_at": "2026-12-21T04:03:13Z",
+      "checked_at": "2026-12-22T04:02:33Z",
       "source_url": "https://marsproxies.com/pricing/residential-proxies/"
     },
     {
@@ -229,7 +229,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "3.45",
-      "checked_at": "2026-12-21T04:03:17Z",
+      "checked_at": "2026-12-22T04:02:37Z",
       "source_url": "https://nodemaven.com/pricing/"
     },
     {
@@ -241,7 +241,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "4.00",
-      "checked_at": "2026-12-21T04:03:20Z",
+      "checked_at": "2026-12-22T04:02:41Z",
       "source_url": "https://oxylabs.io/pricing/residential-proxy-pool"
     },
     {
@@ -253,7 +253,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "1.00",
-      "checked_at": "2026-12-21T04:03:23Z",
+      "checked_at": "2026-12-22T04:02:44Z",
       "source_url": "https://packetstream.io/pricing/"
     },
     {
@@ -265,7 +265,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "1.00",
-      "checked_at": "2026-12-21T04:03:27Z",
+      "checked_at": "2026-12-22T04:02:47Z",
       "source_url": "https://proxidize.com/residential-proxies-pricing/"
     },
     {
@@ -277,7 +277,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "1.53",
-      "checked_at": "2026-12-21T04:03:33Z",
+      "checked_at": "2026-12-22T04:02:54Z",
       "source_url": "https://proxmint.com/pricing"
     },
     {
@@ -289,8 +289,20 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "1.20",
-      "checked_at": "2026-12-21T04:03:36Z",
+      "checked_at": "2026-12-22T04:02:57Z",
       "source_url": "https://www.proxy-cheap.com/pricing/rotating-residential-proxies"
+    },
+    {
+      "slug": "proxy-monster",
+      "name": "proxy.monster",
+      "status": "active",
+      "category": "residential",
+      "unit": "per_gb",
+      "currency": "USD",
+      "reference_quantity": "50",
+      "headline_price": "2.75",
+      "checked_at": "2026-12-22T04:03:03Z",
+      "source_url": "https://proxy.monster/pricing/"
     },
     {
       "slug": "proxy-seller",
@@ -301,7 +313,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "2.50",
-      "checked_at": "2026-12-21T04:03:43Z",
+      "checked_at": "2026-12-22T04:03:07Z",
       "source_url": "https://proxy-seller.com/residential-proxies/"
     },
     {
@@ -313,7 +325,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "1.42",
-      "checked_at": "2026-12-21T04:03:48Z",
+      "checked_at": "2026-12-22T04:03:12Z",
       "source_url": "https://proxy302.com/pricing/"
     },
     {
@@ -325,7 +337,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "5.3571",
-      "checked_at": "2026-12-21T04:03:51Z",
+      "checked_at": "2026-12-22T04:03:16Z",
       "source_url": "https://proxyempire.io/pricing-table/"
     },
     {
@@ -337,7 +349,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "2.65",
-      "checked_at": "2026-12-21T04:03:55Z",
+      "checked_at": "2026-12-22T04:03:19Z",
       "source_url": "https://proxyscrape.com/products/residential-proxies"
     },
     {
@@ -349,7 +361,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "0.90",
-      "checked_at": "2026-12-21T04:03:59Z",
+      "checked_at": "2026-12-22T04:03:24Z",
       "source_url": "https://www.proxyshare.com/pricing/residential-proxies/"
     },
     {
@@ -361,7 +373,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "1.35",
-      "checked_at": "2026-12-21T04:04:03Z",
+      "checked_at": "2026-12-22T04:03:29Z",
       "source_url": "https://psbproxy.io/en/prices/residential-proxy"
     },
     {
@@ -373,7 +385,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "1.00",
-      "checked_at": "2026-12-21T04:04:10Z",
+      "checked_at": "2026-12-22T04:03:35Z",
       "source_url": "https://quanticdata.io/residential-proxies/volume-pricing/"
     },
     {
@@ -385,7 +397,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "1.04",
-      "checked_at": "2026-12-21T04:04:18Z",
+      "checked_at": "2026-12-22T04:03:42Z",
       "source_url": "https://www.rapidproxy.io/residential-proxies/pricing"
     },
     {
@@ -397,7 +409,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "2.00",
-      "checked_at": "2026-12-21T04:04:21Z",
+      "checked_at": "2026-12-22T04:03:46Z",
       "source_url": "https://rayobyte.com/products/residential-proxies/"
     },
     {
@@ -409,7 +421,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "1.00",
-      "checked_at": "2026-12-21T04:04:24Z",
+      "checked_at": "2026-12-22T04:03:49Z",
       "source_url": "https://shifter.io/pricing/residential-proxies"
     },
     {
@@ -421,7 +433,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "3.25",
-      "checked_at": "2026-12-21T04:04:28Z",
+      "checked_at": "2026-12-22T04:03:52Z",
       "source_url": "https://www.simplynode.io/"
     },
     {
@@ -433,7 +445,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "3.00",
-      "checked_at": "2026-12-21T04:04:31Z",
+      "checked_at": "2026-12-22T04:03:55Z",
       "source_url": "https://soax.com/pricing"
     },
     {
@@ -445,7 +457,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "1.50",
-      "checked_at": "2026-12-21T04:04:34Z",
+      "checked_at": "2026-12-22T04:03:59Z",
       "source_url": "https://www.thordata.com/pricing/residential-proxies/"
     },
     {
@@ -457,7 +469,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "2.45",
-      "checked_at": "2026-12-21T04:04:38Z",
+      "checked_at": "2026-12-22T04:04:03Z",
       "source_url": "https://www.webshare.io/pricing"
     }
   ]
