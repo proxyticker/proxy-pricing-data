@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:04:24Z",
+  "generated_at": "2026-12-27T04:04:27Z",
   "data_changed_at": "2026-12-19T14:56:32Z",
   "license": "CC-BY-4.0",
   "attribution": "ProxyTicker, https://proxyticker.com",
@@ -13,7 +13,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "3.50",
-      "checked_at": "2026-12-26T04:00:40Z",
+      "checked_at": "2026-12-27T04:00:43Z",
       "source_url": "https://catproxies.com/pricing"
     },
     {
@@ -25,7 +25,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "2.00",
-      "checked_at": "2026-12-26T04:00:51Z",
+      "checked_at": "2026-12-27T04:00:54Z",
       "source_url": "https://dataimpulse.com/residential-proxies/"
     },
     {
@@ -37,7 +37,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "3.40",
-      "checked_at": "2026-12-26T04:01:09Z",
+      "checked_at": "2026-12-27T04:01:12Z",
       "source_url": "https://evomi.com/product/mobile-proxies"
     },
     {
@@ -49,7 +49,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "3.06",
-      "checked_at": "2026-12-26T04:01:15Z",
+      "checked_at": "2026-12-27T04:01:19Z",
       "source_url": "https://fleetproxy.io/pricing"
     },
     {
@@ -61,7 +61,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "6.00",
-      "checked_at": "2026-12-26T04:01:23Z",
+      "checked_at": "2026-12-27T04:01:26Z",
       "source_url": "https://froxy.com/en/pricing"
     },
     {
@@ -73,7 +73,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "1.50",
-      "checked_at": "2026-12-26T04:01:41Z",
+      "checked_at": "2026-12-27T04:01:44Z",
       "source_url": "https://hproxy.com/pricing/mobile-proxies"
     },
     {
@@ -85,7 +85,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "6.00",
-      "checked_at": "2026-12-26T04:02:24Z",
+      "checked_at": "2026-12-27T04:02:27Z",
       "source_url": "https://infatica.io/pricing/"
     },
     {
@@ -97,7 +97,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "2.59",
-      "checked_at": "2026-12-26T04:02:30Z",
+      "checked_at": "2026-12-27T04:02:33Z",
       "source_url": "https://www.ipoasis.com/proxy/mobile"
     },
     {
@@ -109,7 +109,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "2.00",
-      "checked_at": "2026-12-26T04:03:08Z",
+      "checked_at": "2026-12-27T04:03:11Z",
       "source_url": "https://proxidize.com/mobile-proxy-pricing/"
     },
     {
@@ -121,7 +121,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "5.99",
-      "checked_at": "2026-12-26T04:03:18Z",
+      "checked_at": "2026-12-27T04:03:21Z",
       "source_url": "https://www.proxy-cheap.com/services/mobile-proxies"
     },
     {
@@ -133,7 +133,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "6.6667",
-      "checked_at": "2026-12-26T04:03:33Z",
+      "checked_at": "2026-12-27T04:03:36Z",
       "source_url": "https://proxyempire.io/pricing-table/"
     },
     {
@@ -145,7 +145,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "2.65",
-      "checked_at": "2026-12-26T04:03:37Z",
+      "checked_at": "2026-12-27T04:03:39Z",
       "source_url": "https://proxyscrape.com/products/residential-proxies"
     },
     {
@@ -157,7 +157,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "2.70",
-      "checked_at": "2026-12-26T04:03:48Z",
+      "checked_at": "2026-12-27T04:03:51Z",
       "source_url": "https://psbproxy.io/en/prices/mobile-proxy"
     },
     {
@@ -169,7 +169,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "3.00",
-      "checked_at": "2026-12-26T04:03:55Z",
+      "checked_at": "2026-12-27T04:03:57Z",
       "source_url": "https://quanticdata.io/mobile-proxies/"
     },
     {
@@ -181,7 +181,7 @@
       "currency": "USD",
       "reference_quantity": "50",
       "headline_price": "3.25",
-      "checked_at": "2026-12-26T04:04:13Z",
+      "checked_at": "2026-12-27T04:04:16Z",
       "source_url": "https://www.simplynode.io/"
     }
   ]
